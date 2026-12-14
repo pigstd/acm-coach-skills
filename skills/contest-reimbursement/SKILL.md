@@ -9,6 +9,11 @@ Inspect the actual evidence, reconcile expenses, and prepare a local reimburseme
 
 ## Establish the applicable conventions
 
+Apply the coach's invoice collection rule by contest venue before checking for missing materials or calculating totals. Assess each contest separately, even in a combined package.
+
+- **上海市内比赛**：实际发生打车费或餐饮费时，教练需收集对应的打车发票或餐饮发票。未发生的费用不列为缺件。
+- **上海以外的比赛**：教练无需处理打车费。即使收到打车材料，也只保留原件，不核算费用、不计入报销总额、不放入报销包。无需向教练索取打车发票、打车行程单、车费付款记录、相关通行费凭证或餐饮发票，也不将这些材料列为缺件或待确认项。
+
 Use the current request and earlier confirmations to identify the contest, source files, reference packages, invoice purchaser details, and output location. Organization defaults may come from the suite's local configuration. Discover existing sources before asking for values.
 
 Keep a distinction between the receiving unit's rules, observed practices in completed packages, and a handling choice confirmed by the user. Examples establish an output convention. Formal eligibility, limits, approval procedures, and deadlines require their own evidence.

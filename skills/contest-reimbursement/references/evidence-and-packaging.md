@@ -11,8 +11,9 @@ Use the receiving unit's documented rules and the user's confirmed exceptions to
 | Train | Railway electronic ticket for each traveler and journey | Payment record where required, name/date/train/route/seat; order details when existing tickets leave an ambiguity |
 | Airfare | Airline electronic ticket itinerary or the available platform booking-service invoice | Booking and payment details, all travelers and directions, route/flight/date/cabin, fare and add-on breakdown |
 | Hotel | Accommodation or booking-service invoice | Hotel order/stay record, check-in/check-out, room type/count, nights, actual guest count, payment details where required |
-| Ride-hailing | Passenger-transport invoice | Platform itinerary with date, pickup/dropoff, trip amount and payer association |
-| Tolls | Toll invoice | Corresponding journey and payment relation, with separate amounts counted once |
+| Taxi or ride-hailing (上海市内比赛 only) | 打车发票 | Match available itinerary details to the date, pickup/dropoff, trip amount and payer |
+| Meals (上海市内比赛 only) | 餐饮发票 | Match the date, restaurant and amount |
+| Tolls associated with a ride (上海市内比赛 only) | Corresponding toll invoice if separately billed | Match to the ride and count the amount once |
 
 Supporting facts can span documents. An accommodation invoice can provide room/nights details while an order provides dates and payment status. A complete order may carry sufficient payment information for the convention being followed. A platform payment merchant can differ from the invoice issuer. Check order identifiers and hotel details.
 
@@ -67,11 +68,18 @@ Use financial values as `Decimal` or integer minor units. Keep `invoice amount`,
     酒店订单2-日期-房型间夜数.png
     酒店付款1-日期时间-实付金额.png
     酒店付款2-日期时间-实付金额.png
+```
+
+Only for contests held in Shanghai, add the following folders for expenses actually incurred. Include supporting files as applicable.
+
+```text
   打车费-小计/
-    垫付人或城市-小计/
-      发票.pdf
+    垫付人-小计/
+      打车发票.pdf
       行程单.pdf
       对应通行费发票.pdf
+  餐饮费-小计/
+    餐饮发票-日期-金额.pdf
 ```
 
 Use only the folders applicable to the actual expenses. An itinerary may cover several rides; a shared payment may cover several invoice folders. Refer to that coverage in the summary rather than adding it to multiple subtotals. For a multi-person flight invoice, put `多人合开` in its output filename when useful. Individual original tickets can instead use traveler names. Preserve the original extension.
